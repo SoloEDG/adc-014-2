@@ -49,5 +49,7 @@ int main() {
                                      std::vector<int>{0, 0}); }
     catch (const std::invalid_argument&) { rejected = true; }
     assert(rejected);
+    adc014::slide_selftest();
+    adc014::slide_guard_check();
     std::cout << "length/alignment matrix and guard-page checks passed\n";
 }
